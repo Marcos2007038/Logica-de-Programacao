@@ -7,33 +7,31 @@ public class Main {
 
 //      Questões 001-100 — Condicionais e Operadores Lógicos (Fácil)
 
-        /*Q13: Dado o número de um mês (1 a 12), diga a qual estação do ano ele pertence no hemisfério sul (considere
-dezembro, janeiro e fevereiro como verão). (Fácil)*/
+        /*Q14: Dados três números, diga qual é o maior entre eles. (Fácil)*/
 
-        /*Entrada: 1 Saída: Verão*/
+        /*Entrada: 4, 9, 2 Saída: 9*/
 
-        int input=-4;
+        String numeros="1,90,908";
 
-        if(input<=0 || input >12){
-            System.out.println("Input inválido");
+        String[] newString= numeros.replaceAll("\\s+", "")
+                .split(",");
+
+        if(newString.length >5) {
+            System.out.println("Entrada não valida");
             return;
         }
 
-        String resu="";
+        //Coletas dos dados
+        int valorA=Integer.parseInt(newString[0]);
+        int valorB=Integer.parseInt(newString[1]);
+        int valorC=Integer.parseInt(newString[2]);
 
-        if(input == 1 || input==2 || input==12){
-            resu="Verão";
-
-        }else if(input >= 3 && input <=5){
-            resu="Outono";
-
-        } else if (input >= 6 && input <=9) {
-            resu="inverno";
+        if(valorA > valorB && valorA > valorC){
+            System.out.println("O valor:"+valorA);
+        }else if(valorB > valorC){
+            System.out.println("O valor:"+valorB);
         }else{
-            resu="Primavera";
+            System.out.println("O valor:"+valorC);
         }
-
-        System.out.println(resu);
-
     }
 }
