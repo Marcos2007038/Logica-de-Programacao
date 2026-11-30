@@ -7,24 +7,28 @@ public class Main {
 
 //      Questões 001-100 — Condicionais e Operadores Lógicos (Fácil)
 
-        /*Q15: Dado o número de um dia da semana (1 a 7, sendo 1 = domingo), diga se é dia útil ou fim de semana. (Fácil)*/
+        /*Q16: Dada a velocidade de um carro em uma via com limite de 80 km/h, diga se o motorista está acima do limite. (Fácil)*/
 
-        /*Entrada: 3 Saída: Dia útil*/
-        
-        int dia_numero=2;
+        /*Entrada: 95 Saída: Acima do limite*/
 
-        if(dia_numero <=0 && dia_numero<=7){
-            System.out.println("Tem que ser um número entre 1 e 7");
+        int velocidade=81;
+
+        if(velocidade <= 0 && velocidade >= 350){
+            System.out.println("Valores não válidos");
             return;
         }
 
-        if(dia_numero == 1 || dia_numero==7){
-            System.out.println("Fim de semana");
-            return;
+        String rest="";
+
+        if(velocidade > 0 && velocidade <=80){
+            rest="Lento";
+        } else if (velocidade > 80 && velocidade <= 200) {
+            rest="Mediano";
         }else{
-            System.out.println("É um dia útil");
-            return;
+            rest="Rápido";
         }
 
+
+        System.out.println("A sua velocidade é: "+rest);
     }
 }
