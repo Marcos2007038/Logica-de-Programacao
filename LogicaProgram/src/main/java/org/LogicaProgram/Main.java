@@ -7,31 +7,24 @@ public class Main {
 
 //      Questões 001-100 — Condicionais e Operadores Lógicos (Fácil)
 
-        /*Q14: Dados três números, diga qual é o maior entre eles. (Fácil)*/
+        /*Q15: Dado o número de um dia da semana (1 a 7, sendo 1 = domingo), diga se é dia útil ou fim de semana. (Fácil)*/
 
-        /*Entrada: 4, 9, 2 Saída: 9*/
+        /*Entrada: 3 Saída: Dia útil*/
+        
+        int dia_numero=2;
 
-        String numeros="1,90,908";
-
-        String[] newString= numeros.replaceAll("\\s+", "")
-                .split(",");
-
-        if(newString.length >5) {
-            System.out.println("Entrada não valida");
+        if(dia_numero <=0 && dia_numero<=7){
+            System.out.println("Tem que ser um número entre 1 e 7");
             return;
         }
 
-        //Coletas dos dados
-        int valorA=Integer.parseInt(newString[0]);
-        int valorB=Integer.parseInt(newString[1]);
-        int valorC=Integer.parseInt(newString[2]);
-
-        if(valorA > valorB && valorA > valorC){
-            System.out.println("O valor:"+valorA);
-        }else if(valorB > valorC){
-            System.out.println("O valor:"+valorB);
+        if(dia_numero == 1 || dia_numero==7){
+            System.out.println("Fim de semana");
+            return;
         }else{
-            System.out.println("O valor:"+valorC);
+            System.out.println("É um dia útil");
+            return;
         }
+
     }
 }
